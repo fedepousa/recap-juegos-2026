@@ -1,0 +1,3119 @@
+{
+  "ajedrez": {
+    "biome": "checker",
+    "colors": [
+      "#f3ead8",
+      "#334155"
+    ],
+    "scatter": [
+      "#cbd5e1",
+      "#475569",
+      "#94a3b8"
+    ],
+    "props": [
+      {
+        "icon": "chess-king",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "chess-rook",
+        "res": 11,
+        "x": -4.1,
+        "z": 2.1,
+        "color": "#1e293b",
+        "tr": false,
+        "rot": 0.35
+      },
+      {
+        "icon": "chess-knight",
+        "res": 10,
+        "x": 4.1,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": -0.35
+      }
+    ],
+    "aliases": [
+      "chess"
+    ]
+  },
+  "regicidio": {
+    "biome": "carpet",
+    "colors": [
+      "#334155",
+      "#991b1b"
+    ],
+    "scatter": [
+      "#7f1d1d",
+      "#475569",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "crown",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "crossed-swords",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0.35
+      },
+      {
+        "icon": "hearts",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": true,
+        "rot": -0.35
+      }
+    ],
+    "aliases": [
+      "regicide"
+    ]
+  },
+  "scoundrel": {
+    "biome": "moss",
+    "colors": [
+      "#3f3f46",
+      "#4d7c0f"
+    ],
+    "scatter": [
+      "#52525b",
+      "#65a30d",
+      "#3f3f46"
+    ],
+    "props": [
+      {
+        "icon": "dungeon-gate",
+        "res": 16,
+        "x": 0,
+        "z": -2.0,
+        "color": "#71717a",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "health-potion",
+        "res": 10,
+        "x": -4.2,
+        "z": 2.3,
+        "color": "#ef4444",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "skull-crossed-bones",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.3,
+        "color": "#e5e5e5",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "no escape": {
+    "biome": "hazard",
+    "colors": [
+      "#1e293b",
+      "#eab308"
+    ],
+    "scatter": [
+      "#334155",
+      "#ef4444",
+      "#22c55e"
+    ],
+    "props": [
+      {
+        "icon": "exit-door",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#22c55e",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "padlock",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.3,
+        "color": "#facc15",
+        "tr": false,
+        "rot": 0.35
+      },
+      {
+        "icon": "maze",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.3,
+        "color": "#94a3b8",
+        "tr": false,
+        "rot": -0.35
+      }
+    ]
+  },
+  "flip 7": {
+    "biome": "solid",
+    "colors": [
+      "#f1f5f9",
+      "#e2e8f0"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#06b6d4",
+      "#ec4899",
+      "#22c55e",
+      "#8b5cf6"
+    ],
+    "props": [
+      {
+        "icon": "card-random",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "snowflake-1",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": -0.3
+      },
+      {
+        "icon": "poker-hand",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#ec4899",
+        "tr": false,
+        "rot": 0.3
+      }
+    ],
+    "aliases": [
+      "flip7"
+    ]
+  },
+  "uno": {
+    "biome": "solid",
+    "colors": [
+      "#fef2f2",
+      "#fee2e2"
+    ],
+    "scatter": [
+      "#ef4444",
+      "#eab308",
+      "#22c55e",
+      "#3b82f6"
+    ],
+    "props": [
+      {
+        "icon": "card-draw",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "cycle",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#eab308",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "card-play",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#3b82f6",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "cartografos": {
+    "biome": "parchment",
+    "colors": [
+      "#efe3c8",
+      "#a16207"
+    ],
+    "scatter": [
+      "#78350f",
+      "#15803d",
+      "#0284c7"
+    ],
+    "props": [
+      {
+        "icon": "treasure-map",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#b45309",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "quill-ink",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#1e293b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "compass",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "cartographers",
+      "cartógrafos"
+    ]
+  },
+  "red 7": {
+    "biome": "solid",
+    "colors": [
+      "#1e1b4b",
+      "#312e81"
+    ],
+    "scatter": [
+      "#ef4444",
+      "#f97316",
+      "#eab308",
+      "#22c55e",
+      "#3b82f6",
+      "#a855f7"
+    ],
+    "props": [
+      {
+        "icon": "rainbow-star",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ef4444",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "card-pick",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "podium",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#eab308",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "red7"
+    ]
+  },
+  "take 6": {
+    "biome": "wood",
+    "colors": [
+      "#78350f",
+      "#92400e"
+    ],
+    "scatter": [
+      "#ef4444",
+      "#f59e0b",
+      "#fef3c7"
+    ],
+    "props": [
+      {
+        "icon": "bull",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "card-discard",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "bull-horns",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#fef3c7",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "take6",
+      "6 nimmt!",
+      "6 nimmt",
+      "toma 6"
+    ]
+  },
+  "oceanos de papel": {
+    "biome": "water",
+    "colors": [
+      "#0284c7",
+      "#38bdf8"
+    ],
+    "scatter": [
+      "#bae6fd",
+      "#f8fafc",
+      "#f59e0b",
+      "#ec4899"
+    ],
+    "props": [
+      {
+        "icon": "paper-boat",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "crab",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "shark-fin",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#1e3a8a",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "sea salt & paper",
+      "sea salt and paper",
+      "océanos de papel"
+    ]
+  },
+  "the white castle": {
+    "biome": "stone",
+    "colors": [
+      "#e2e8f0",
+      "#94a3b8"
+    ],
+    "scatter": [
+      "#f8fafc",
+      "#f472b6",
+      "#dc2626",
+      "#38bdf8"
+    ],
+    "props": [
+      {
+        "icon": "pagoda",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "stone-bridge",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "rolling-dices",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "el castillo blanco"
+    ]
+  },
+  "spirit island": {
+    "biome": "forest",
+    "colors": [
+      "#14532d",
+      "#15803d"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#f97316",
+      "#38bdf8",
+      "#a855f7"
+    ],
+    "props": [
+      {
+        "icon": "island",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#22c55e",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "volcano",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f97316",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "lightning-trio",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "kitsune": {
+    "biome": "carpet",
+    "colors": [
+      "#1e1b4b",
+      "#be123c"
+    ],
+    "scatter": [
+      "#fb923c",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "fox-head",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "temple-gate",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "lantern",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#fde047",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "cat chaos": {
+    "biome": "solid",
+    "colors": [
+      "#fef3c7",
+      "#fde68a"
+    ],
+    "scatter": [
+      "#f97316",
+      "#ec4899",
+      "#8b5cf6"
+    ],
+    "props": [
+      {
+        "icon": "cat",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "paw-print",
+        "res": 10,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#ec4899",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "explosion-rays",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#8b5cf6",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "la isla secreta": {
+    "biome": "water",
+    "colors": [
+      "#0369a1",
+      "#0ea5e9"
+    ],
+    "scatter": [
+      "#facc15",
+      "#22c55e",
+      "#f97316"
+    ],
+    "props": [
+      {
+        "icon": "palm-tree",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "locked-chest",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "compass",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "isla secreta"
+    ]
+  },
+  "ticket to ride new york": {
+    "biome": "stone",
+    "colors": [
+      "#334155",
+      "#475569"
+    ],
+    "scatter": [
+      "#facc15",
+      "#ef4444",
+      "#38bdf8"
+    ],
+    "props": [
+      {
+        "icon": "modern-city",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "city-car",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "railway",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "aventureros al tren nueva york"
+    ]
+  },
+  "schotten totten": {
+    "biome": "forest",
+    "colors": [
+      "#166534",
+      "#1e3a8a"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#ef4444",
+      "#cbd5e1"
+    ],
+    "props": [
+      {
+        "icon": "stone-pile",
+        "res": 15,
+        "x": 0,
+        "z": -1.5,
+        "color": "#94a3b8",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "broadsword",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "round-shield",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#1d4ed8",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "battle line"
+    ]
+  },
+  "ticket to ride": {
+    "biome": "parchment",
+    "colors": [
+      "#e7dbc3",
+      "#b45309"
+    ],
+    "scatter": [
+      "#dc2626",
+      "#2563eb",
+      "#16a34a",
+      "#eab308"
+    ],
+    "props": [
+      {
+        "icon": "steam-locomotive",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "railway",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#78350f",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "ticket",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "aventureros al tren"
+    ]
+  },
+  "aviones y dragones": {
+    "biome": "solid",
+    "colors": [
+      "#dbeafe",
+      "#bfdbfe"
+    ],
+    "scatter": [
+      "#ef4444",
+      "#f97316",
+      "#2563eb"
+    ],
+    "props": [
+      {
+        "icon": "dragon-head",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "biplane",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#2563eb",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "fire",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f97316",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "the red cathedral": {
+    "biome": "stone",
+    "colors": [
+      "#7f1d1d",
+      "#991b1b"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#22c55e",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "church",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "gold-bar",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "gem-pendant",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "la catedral roja"
+    ]
+  },
+  "harmonies": {
+    "biome": "forest",
+    "colors": [
+      "#dcfce7",
+      "#86efac"
+    ],
+    "scatter": [
+      "#38bdf8",
+      "#f59e0b",
+      "#94a3b8",
+      "#16a34a"
+    ],
+    "props": [
+      {
+        "icon": "pine-tree",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "mountains",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#64748b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "river",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#0ea5e9",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "sky team": {
+    "biome": "solid",
+    "colors": [
+      "#0f172a",
+      "#1e293b"
+    ],
+    "scatter": [
+      "#38bdf8",
+      "#f59e0b",
+      "#22c55e"
+    ],
+    "props": [
+      {
+        "icon": "commercial-airplane",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "radar-sweep",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#22c55e",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "rolling-dices",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "mysterium park": {
+    "biome": "carpet",
+    "colors": [
+      "#3b0764",
+      "#be185d"
+    ],
+    "scatter": [
+      "#facc15",
+      "#38bdf8",
+      "#f472b6"
+    ],
+    "props": [
+      {
+        "icon": "camping-tent",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#ec4899",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "crystal-ball",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "ghost",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#e2e8f0",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "mysterium": {
+    "biome": "moss",
+    "colors": [
+      "#1e1b4b",
+      "#312e81"
+    ],
+    "scatter": [
+      "#c084fc",
+      "#38bdf8",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "ghost",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#4c1d95",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "crystal-ball",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#a855f7",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "candle-flame",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "lucky numbers": {
+    "biome": "forest",
+    "colors": [
+      "#15803d",
+      "#16a34a"
+    ],
+    "scatter": [
+      "#4ade80",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "clover",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#22c55e",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "flower-pot",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "sparkles",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "el camarero": {
+    "biome": "checker",
+    "colors": [
+      "#f8fafc",
+      "#dc2626"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#1e293b",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "hot-meal",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "wine-glass",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#dc2626",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "fork-knife-spoon",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "camarero"
+    ]
+  },
+  "triunfo": {
+    "biome": "carpet",
+    "colors": [
+      "#1e293b",
+      "#ca8a04"
+    ],
+    "scatter": [
+      "#facc15",
+      "#f8fafc",
+      "#ef4444"
+    ],
+    "props": [
+      {
+        "icon": "trophy",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "card-play",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "laurel-crown",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#eab308",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "el laberinto magico": {
+    "biome": "stone",
+    "colors": [
+      "#312e81",
+      "#4338ca"
+    ],
+    "scatter": [
+      "#a855f7",
+      "#38bdf8",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "maze",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#6366f1",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "pointy-hat",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#a855f7",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "magnet",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "el laberinto mágico",
+      "the magic labyrinth",
+      "das magische labyrinth"
+    ]
+  },
+  "ticket to ride san francisco": {
+    "biome": "water",
+    "colors": [
+      "#0284c7",
+      "#38bdf8"
+    ],
+    "scatter": [
+      "#dc2626",
+      "#f59e0b",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "suspension-bridge",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "railway",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "sailboat",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "aventureros al tren san francisco"
+    ]
+  },
+  "take time": {
+    "biome": "parchment",
+    "colors": [
+      "#1e293b",
+      "#f59e0b"
+    ],
+    "scatter": [
+      "#facc15",
+      "#38bdf8",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "pocket-watch",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "hourglass",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "sun-cloud",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "seasons": {
+    "biome": "forest",
+    "colors": [
+      "#065f46",
+      "#d97706"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#f59e0b",
+      "#38bdf8",
+      "#ec4899"
+    ],
+    "props": [
+      {
+        "icon": "crystal-wand",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#a855f7",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "sun",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "snowflake-1",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "carcassonne": {
+    "biome": "forest",
+    "colors": [
+      "#4d7c0f",
+      "#65a30d"
+    ],
+    "scatter": [
+      "#d97706",
+      "#ef4444",
+      "#3b82f6",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "castle",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#b45309",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "church",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#e2e8f0",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "road",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d6d3d1",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "sherlock holmes consulting detective the thames murders": {
+    "biome": "parchment",
+    "colors": [
+      "#d6c7a9",
+      "#57534e"
+    ],
+    "scatter": [
+      "#78350f",
+      "#1e293b",
+      "#991b1b"
+    ],
+    "props": [
+      {
+        "icon": "magnifying-glass",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#d97706",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "smoking-pipe",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#78350f",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "newspaper",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f5f5f4",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "sherlock holmes consulting detective",
+      "sherlock holmes detective asesor",
+      "sherlock holmes: consulting detective"
+    ]
+  },
+  "quien fue?": {
+    "biome": "solid",
+    "colors": [
+      "#fef9c3",
+      "#fde047"
+    ],
+    "scatter": [
+      "#a16207",
+      "#ec4899",
+      "#38bdf8"
+    ],
+    "props": [
+      {
+        "icon": "sitting-dog",
+        "res": 15,
+        "x": 0,
+        "z": -1.5,
+        "color": "#b45309",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "cat",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#475569",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "magnifying-glass",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#0284c7",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "¿quién fue?",
+      "quién fue?",
+      "who did it?"
+    ]
+  },
+  "skull": {
+    "biome": "carpet",
+    "colors": [
+      "#18181b",
+      "#991b1b"
+    ],
+    "scatter": [
+      "#f43f5e",
+      "#facc15",
+      "#22c55e",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "skull-mask",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "rose",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f43f5e",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "rose",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "skull & roses",
+      "skull and roses"
+    ]
+  },
+  "dame cinco": {
+    "biome": "solid",
+    "colors": [
+      "#ffedd5",
+      "#fed7aa"
+    ],
+    "scatter": [
+      "#f97316",
+      "#ec4899",
+      "#06b6d4"
+    ],
+    "props": [
+      {
+        "icon": "hand",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "card-play",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#06b6d4",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "stopwatch",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "give me five"
+    ]
+  },
+  "cities": {
+    "biome": "stone",
+    "colors": [
+      "#cbd5e1",
+      "#94a3b8"
+    ],
+    "scatter": [
+      "#3b82f6",
+      "#22c55e",
+      "#f59e0b",
+      "#ef4444"
+    ],
+    "props": [
+      {
+        "icon": "modern-city",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#3b82f6",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "house",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "pine-tree",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "welcome to": {
+    "biome": "forest",
+    "colors": [
+      "#bbf7d0",
+      "#86efac"
+    ],
+    "scatter": [
+      "#38bdf8",
+      "#f472b6",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "house",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f472b6",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "waves",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "wooden-fence",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "welcome to...",
+      "welcome to your perfect home"
+    ]
+  },
+  "the lord of the rings the fellowship of the ring trick taking game": {
+    "biome": "forest",
+    "colors": [
+      "#14532d",
+      "#166534"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#22c55e",
+      "#cbd5e1"
+    ],
+    "props": [
+      {
+        "icon": "ring",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "wizard-staff",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "bow-arrow",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#22c55e",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "the fellowship of the ring trick taking game",
+      "the lord of the rings: the fellowship of the ring - trick-taking game",
+      "la comunidad del anillo juego de bazas"
+    ]
+  },
+  "the mind": {
+    "biome": "space",
+    "colors": [
+      "#0f172a",
+      "#4c1d95"
+    ],
+    "scatter": [
+      "#38bdf8",
+      "#ec4899",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "brain",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ec4899",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "rabbit",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "shuriken",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "cascadia": {
+    "biome": "forest",
+    "colors": [
+      "#166534",
+      "#0284c7"
+    ],
+    "scatter": [
+      "#16a34a",
+      "#0ea5e9",
+      "#d97706",
+      "#f97316"
+    ],
+    "props": [
+      {
+        "icon": "bear-head",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#92400e",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "deer-head",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "eagle-head",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "bomb busters": {
+    "biome": "hazard",
+    "colors": [
+      "#18181b",
+      "#dc2626"
+    ],
+    "scatter": [
+      "#facc15",
+      "#3b82f6",
+      "#ef4444",
+      "#22c55e"
+    ],
+    "props": [
+      {
+        "icon": "time-bomb",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "scissors",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "dynamite",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#3b82f6",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "bombbusters"
+    ]
+  },
+  "micro macro crime city all in": {
+    "biome": "solid",
+    "colors": [
+      "#f8fafc",
+      "#e2e8f0"
+    ],
+    "scatter": [
+      "#0f172a",
+      "#ef4444",
+      "#64748b"
+    ],
+    "props": [
+      {
+        "icon": "magnifying-glass",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#0f172a",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "city-car",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#334155",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "boot-prints",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "micromacro: crime city",
+      "micromacro crime city",
+      "micro macro crime city"
+    ]
+  },
+  "bandido": {
+    "biome": "stone",
+    "colors": [
+      "#3f3f46",
+      "#52525b"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#ef4444",
+      "#94a3b8"
+    ],
+    "props": [
+      {
+        "icon": "handcuffs",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#475569",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "maze",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "lantern-flame",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "say my name": {
+    "biome": "solid",
+    "colors": [
+      "#fdf2f8",
+      "#fbcfe8"
+    ],
+    "scatter": [
+      "#ec4899",
+      "#8b5cf6",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "talk",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ec4899",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "hourglass",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "megaphone",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#8b5cf6",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "codenames disney edition": {
+    "biome": "space",
+    "colors": [
+      "#1e3a8a",
+      "#3b82f6"
+    ],
+    "scatter": [
+      "#facc15",
+      "#ec4899",
+      "#f8fafc"
+    ],
+    "props": [
+      {
+        "icon": "castle",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#60a5fa",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "sparkles",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "spyglass",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "codenames disney",
+      "código secreto disney"
+    ]
+  },
+  "akropolis": {
+    "biome": "stone",
+    "colors": [
+      "#f1f5f9",
+      "#cbd5e1"
+    ],
+    "scatter": [
+      "#0284c7",
+      "#eab308",
+      "#ef4444",
+      "#a855f7"
+    ],
+    "props": [
+      {
+        "icon": "greek-temple",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "ionic-column",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#0284c7",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "amphora",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "two towers trick taking game": {
+    "biome": "moss",
+    "colors": [
+      "#1f2937",
+      "#374151"
+    ],
+    "scatter": [
+      "#f97316",
+      "#f59e0b",
+      "#cbd5e1"
+    ],
+    "props": [
+      {
+        "icon": "watchtower",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#111827",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "watchtower",
+        "res": 12,
+        "x": -4.2,
+        "z": 2.1,
+        "color": "#475569",
+        "tr": false,
+        "rot": 0.25
+      },
+      {
+        "icon": "burning-eye",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f97316",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "two towers trick tacking game",
+      "the two towers trick taking game",
+      "the lord of the rings: the two towers - trick-taking game"
+    ]
+  },
+  "delicats": {
+    "biome": "solid",
+    "colors": [
+      "#fff1f2",
+      "#ffe4e6"
+    ],
+    "scatter": [
+      "#fb7185",
+      "#f59e0b",
+      "#a78bfa"
+    ],
+    "props": [
+      {
+        "icon": "cupcake",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f43f5e",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "cat",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "cake-slice",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#a78bfa",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "backgammon": {
+    "biome": "wood",
+    "colors": [
+      "#78350f",
+      "#b45309"
+    ],
+    "scatter": [
+      "#f8fafc",
+      "#1e293b",
+      "#dc2626"
+    ],
+    "props": [
+      {
+        "icon": "rolling-dices",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "coins",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#1e293b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "coins",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "pistas cruzadas": {
+    "biome": "checker",
+    "colors": [
+      "#f8fafc",
+      "#e2e8f0"
+    ],
+    "scatter": [
+      "#3b82f6",
+      "#f59e0b",
+      "#10b981"
+    ],
+    "props": [
+      {
+        "icon": "crosshair",
+        "res": 15,
+        "x": 0,
+        "z": -1.5,
+        "color": "#2563eb",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "thought-bubble",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#10b981",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "key",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "cross clues"
+    ]
+  },
+  "la morada maldita": {
+    "biome": "moss",
+    "colors": [
+      "#1c1917",
+      "#292524"
+    ],
+    "scatter": [
+      "#10b981",
+      "#7c3aed",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "house",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#334155",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "octopus",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#059669",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "magnifying-glass",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "mansions of madness",
+      "las mansiones de la locura"
+    ]
+  },
+  "grua de peluches": {
+    "biome": "solid",
+    "colors": [
+      "#fce7f3",
+      "#fbcfe8"
+    ],
+    "scatter": [
+      "#ec4899",
+      "#38bdf8",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "bear-face",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "mechanical-arm",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#94a3b8",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "star-formation",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#facc15",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "grúa de peluches"
+    ]
+  },
+  "cryptid": {
+    "biome": "forest",
+    "colors": [
+      "#14532d",
+      "#0f766e"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#f59e0b",
+      "#38bdf8",
+      "#ef4444"
+    ],
+    "props": [
+      {
+        "icon": "footprint",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "binoculars",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "camping-tent",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "gloomhaven fauces del leon": {
+    "biome": "stone",
+    "colors": [
+      "#27272a",
+      "#3f3f46"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#ef4444",
+      "#a855f7"
+    ],
+    "props": [
+      {
+        "icon": "lion",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#d97706",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "battle-axe",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "spell-book",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#a855f7",
+        "tr": true,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "gloomhaven: jaws of the lion",
+      "gloomhaven jaws of the lion",
+      "gloomhaven: fauces del león"
+    ]
+  },
+  "the grizzled": {
+    "biome": "moss",
+    "colors": [
+      "#44403c",
+      "#57534e"
+    ],
+    "scatter": [
+      "#78716c",
+      "#94a3b8",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "gas-mask",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#78716c",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "raining",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#60a5fa",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "coffee-cup",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "los poilus"
+    ]
+  },
+  "little town": {
+    "biome": "forest",
+    "colors": [
+      "#65a30d",
+      "#84cc16"
+    ],
+    "scatter": [
+      "#b45309",
+      "#38bdf8",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "village",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#b45309",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "wheat",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#eab308",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "wood-pile",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#78350f",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "dorfromantik": {
+    "biome": "forest",
+    "colors": [
+      "#4d7c0f",
+      "#eab308"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#facc15",
+      "#38bdf8",
+      "#dc2626"
+    ],
+    "props": [
+      {
+        "icon": "windmill",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#dc2626",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "steam-locomotive",
+        "res": 10,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#1e293b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "oak",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "dorf romantik"
+    ]
+  },
+  "claim 2": {
+    "biome": "carpet",
+    "colors": [
+      "#1e1b4b",
+      "#4338ca"
+    ],
+    "scatter": [
+      "#a855f7",
+      "#22c55e",
+      "#f59e0b"
+    ],
+    "props": [
+      {
+        "icon": "crown",
+        "res": 15,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "dragon-head",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#22c55e",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "ogre",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#a855f7",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "faraway": {
+    "biome": "sand",
+    "colors": [
+      "#fef3c7",
+      "#38bdf8"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#f59e0b",
+      "#0ea5e9",
+      "#ec4899"
+    ],
+    "props": [
+      {
+        "icon": "mountains",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#0ea5e9",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "compass",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "temple-gate",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#ec4899",
+        "tr": true,
+        "rot": -0.3
+      }
+    ]
+  },
+  "rabbitz and robots": {
+    "biome": "solid",
+    "colors": [
+      "#e0f2fe",
+      "#bae6fd"
+    ],
+    "scatter": [
+      "#f472b6",
+      "#64748b",
+      "#facc15"
+    ],
+    "props": [
+      {
+        "icon": "robot-golem",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#64748b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "rabbit",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f472b6",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "gears",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "barrio": {
+    "biome": "stone",
+    "colors": [
+      "#e7e5e4",
+      "#d6d3d1"
+    ],
+    "scatter": [
+      "#f97316",
+      "#22c55e",
+      "#3b82f6",
+      "#eab308"
+    ],
+    "props": [
+      {
+        "icon": "house",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#f97316",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "oak",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "shop",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#3b82f6",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "cafe": {
+    "biome": "wood",
+    "colors": [
+      "#451a03",
+      "#78350f"
+    ],
+    "scatter": [
+      "#d97706",
+      "#fef3c7",
+      "#a16207"
+    ],
+    "props": [
+      {
+        "icon": "coffee-cup",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#fef3c7",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "coffee-beans",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#92400e",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "sailboat",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "café"
+    ]
+  },
+  "looot": {
+    "biome": "water",
+    "colors": [
+      "#0f172a",
+      "#0369a1"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#cbd5e1",
+      "#16a34a"
+    ],
+    "props": [
+      {
+        "icon": "drakkar",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#b45309",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "viking-helmet",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "gold-bar",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "lunes": {
+    "biome": "solid",
+    "colors": [
+      "#e2e8f0",
+      "#cbd5e1"
+    ],
+    "scatter": [
+      "#ef4444",
+      "#78350f",
+      "#3b82f6"
+    ],
+    "props": [
+      {
+        "icon": "alarm-clock",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "coffee-mug",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#78350f",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "briefcase",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#334155",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "kingdomino": {
+    "biome": "forest",
+    "colors": [
+      "#65a30d",
+      "#eab308"
+    ],
+    "scatter": [
+      "#22c55e",
+      "#0ea5e9",
+      "#facc15",
+      "#78350f"
+    ],
+    "props": [
+      {
+        "icon": "castle",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#3b82f6",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "domino-tiles",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "crown",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "the gang": {
+    "biome": "hazard",
+    "colors": [
+      "#18181b",
+      "#ef4444"
+    ],
+    "scatter": [
+      "#facc15",
+      "#cbd5e1",
+      "#ef4444"
+    ],
+    "props": [
+      {
+        "icon": "money-stack",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#94a3b8",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "poker-hand",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#ef4444",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "domino-mask",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#18181b",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "trickerion": {
+    "biome": "carpet",
+    "colors": [
+      "#1e1b4b",
+      "#7f1d1d"
+    ],
+    "scatter": [
+      "#f59e0b",
+      "#a855f7",
+      "#38bdf8"
+    ],
+    "props": [
+      {
+        "icon": "top-hat",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#18181b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "crystal-wand",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "gears",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "trickerion: legends of illusion"
+    ]
+  },
+  "el destino de la comunidad": {
+    "biome": "moss",
+    "colors": [
+      "#1c1917",
+      "#7f1d1d"
+    ],
+    "scatter": [
+      "#f97316",
+      "#f59e0b",
+      "#22c55e"
+    ],
+    "props": [
+      {
+        "icon": "volcano",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#dc2626",
+        "tr": true,
+        "rot": 0
+      },
+      {
+        "icon": "ring",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f59e0b",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "crossed-swords",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#cbd5e1",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "fate of the fellowship",
+      "the lord of the rings: fate of the fellowship"
+    ]
+  },
+  "hitster": {
+    "biome": "space",
+    "colors": [
+      "#1e1b4b",
+      "#ec4899"
+    ],
+    "scatter": [
+      "#ec4899",
+      "#38bdf8",
+      "#facc15",
+      "#22c55e"
+    ],
+    "props": [
+      {
+        "icon": "microphone",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#18181b",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "musical-notes",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#ec4899",
+        "tr": true,
+        "rot": 0.3
+      },
+      {
+        "icon": "headphones",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#38bdf8",
+        "tr": false,
+        "rot": -0.3
+      }
+    ]
+  },
+  "codigo secreto regreso a hogwarts": {
+    "biome": "carpet",
+    "colors": [
+      "#7f1d1d",
+      "#1e3a8a"
+    ],
+    "scatter": [
+      "#facc15",
+      "#ef4444",
+      "#22c55e",
+      "#3b82f6"
+    ],
+    "props": [
+      {
+        "icon": "pointy-hat",
+        "res": 16,
+        "x": 0,
+        "z": -1.5,
+        "color": "#78350f",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "owl",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "broom",
+        "res": 10,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#d97706",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "código secreto regreso a hogwarts",
+      "codenames: back to hogwarts",
+      "codenames back to hogwarts"
+    ]
+  },
+  "white castle matcha": {
+    "biome": "forest",
+    "colors": [
+      "#dcfce7",
+      "#4d7c0f"
+    ],
+    "scatter": [
+      "#84cc16",
+      "#f8fafc",
+      "#f472b6"
+    ],
+    "props": [
+      {
+        "icon": "pagoda",
+        "res": 16,
+        "x": 0,
+        "z": -1.6,
+        "color": "#f8fafc",
+        "tr": false,
+        "rot": 0
+      },
+      {
+        "icon": "teapot",
+        "res": 11,
+        "x": -4.2,
+        "z": 2.2,
+        "color": "#65a30d",
+        "tr": false,
+        "rot": 0.3
+      },
+      {
+        "icon": "bamboo",
+        "res": 11,
+        "x": 4.2,
+        "z": 2.2,
+        "color": "#16a34a",
+        "tr": false,
+        "rot": -0.3
+      }
+    ],
+    "aliases": [
+      "the white castle: matcha",
+      "the white castle matcha"
+    ]
+  }
+}

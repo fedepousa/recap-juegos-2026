@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Board Game Recap</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div id="webgl-error" class="webgl-error" hidden>
+    <div class="modal-box">
+      <h2>WebGL está deshabilitado</h2>
+      <p>Tu navegador no pudo inicializar el motor 3D. Activá la aceleración de gráficos en la configuración del navegador o probá abrirlo en Firefox.</p>
+    </div>
+  </div>
+
+  <div class="hud">
+    <div class="top-bar">
+      <div class="card main-card">
+        <div class="step-badge" id="step-badge">Cargando catálogo...</div>
+        <div id="game-title">—</div>
+        <div class="players" id="players-list"></div>
+        <div class="stats-panel" id="stats-panel" hidden></div>
+      </div>
+
+      <div class="top-actions">
+        <button id="btn-overview">Vista Panorámica</button>
+        <button id="btn-csv">Cargar CSV</button>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <div class="timeline-wrap" id="timeline-wrap">
+        <input type="range" id="timeline-slider" min="0" max="0" value="0" aria-label="Línea de tiempo de juegos" />
+      </div>
+      <div class="controls">
+        <button id="btn-prev">← Anterior</button>
+        <button id="btn-play" class="primary">▶ Play</button>
+        <button id="btn-next">Siguiente →</button>
+      </div>
+      <div class="hint">Arrastrá para girar · Clic en una loseta para saltar · Flechas o scroll para recorrer</div>
+    </div>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modal-box">
+      <h3>Cargá tu lista de juegos</h3>
+      <p class="modal-sub">
+        Formato CSV: <code>Juego, Jugador1, Jugador2, ...</code> (usá <code>otros</code> para invitados ocasionales).
+      </p>
+      <div class="file-row">
+        <label class="file-btn">
+          Subir archivo .csv
+          <input type="file" id="csv-file" accept=".csv,.txt" hidden />
+        </label>
+        <span id="file-status" class="file-status">o pegá el texto acá abajo</span>
+      </div>
+      <textarea id="csv-input" spellcheck="false"></textarea>
+      <div class="modal-actions">
+        <button id="btn-cancel">Cancelar</button>
+        <button id="btn-apply" class="primary">Generar Recap</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
