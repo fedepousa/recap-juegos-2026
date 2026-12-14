@@ -12,10 +12,16 @@ body {
   user-select: none;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 #canvas-container {
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
   cursor: grab;
+  touch-action: none;
 }
 
 #canvas-container:active {
@@ -296,7 +302,73 @@ textarea {
 }
 
 @media (max-width: 640px) {
-  .hud { padding: 14px; }
-  #game-title { font-size: 21px; }
-  .hint { display: none; }
+  .hud {
+    padding: 10px 12px;
+  }
+
+  .top-bar {
+    gap: 8px;
+  }
+
+  .card {
+    padding: 10px 12px;
+    border-radius: 12px;
+    max-width: 66vw;
+  }
+
+  .step-badge {
+    font-size: 10px;
+  }
+
+  #game-title {
+    font-size: 18px;
+    margin: 2px 0 6px;
+  }
+
+  .players {
+    gap: 4px;
+    max-height: 58px;
+    overflow-y: auto;
+  }
+
+  .pill {
+    font-size: 11px;
+    padding: 3px 8px;
+    gap: 5px;
+  }
+
+  .top-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .top-actions button {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  .controls button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .timeline-wrap {
+    padding: 6px 12px;
+  }
+
+  .stats-grid {
+    gap: 6px;
+  }
+
+  .stat-box {
+    padding: 6px;
+  }
+
+  .stat-val {
+    font-size: 16px;
+  }
+
+  .hint {
+    display: none;
+  }
 }

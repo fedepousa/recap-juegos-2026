@@ -1110,7 +1110,7 @@ function updateFocus(instant = false) {
     statsEl.hidden = false;
   } else {
     targetLookAt.copy(islandCenters[currentIndex]);
-    targetZoom = 1.0;
+    targetZoom = getTileZoom();
 
     dirLight.shadow.camera.left = -28;
     dirLight.shadow.camera.right = 28;
@@ -1168,6 +1168,7 @@ function stopAutoPlay() {
 function goTo(index) {
   if (!entries.length) return;
   isOverview = false;
+  targetYaw = BASE_YAW;
   currentIndex = ((index % entries.length) + entries.length) % entries.length;
   updateFocus();
 }
@@ -1296,7 +1297,13 @@ window.addEventListener('resize', () => {
   camera.bottom = -frustumSize / 2;
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
-  if (isOverview) updateFocus(true);
+  if (isOverview) {
+  updateFocus(true);
+} else {
+  targetZoom = getTileZoom();
+  camera.zoom = targetZoom;
+  camera.updateProjectionMatrix();
+}
 });
 
 // ---------------- LOOP DE ANIMACIÓN ----------------
