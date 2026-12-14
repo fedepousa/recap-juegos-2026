@@ -21,6 +21,7 @@ const HEX_HEIGHT = 0.65;
 const CAM_DIST = 34;
 const CAM_HEIGHT = 20;
 const CAM_SIN_PITCH = CAM_HEIGHT / Math.hypot(CAM_DIST, CAM_HEIGHT);
+const isMobile = window.innerWidth <= 640;
 
 const UP = new THREE.Vector3(0, 1, 0);
 const U_AXIS = new THREE.Vector3(Math.SQRT1_2, 0, -Math.SQRT1_2); // Derecha en pantalla
@@ -120,31 +121,75 @@ async function fetchSvgText(iconName) {
     return text;
   } catch (e) {
     console.warn(`No se pudo cargar ícono "${iconName}":`, e);
-    svgTextCache.set(iconName, null);
     return null;
   }
+}
+
+function buildSvgFromIconifyData(iconData, defaults) {
+  const w = iconData.width ?? defaults.width ?? 512;
+  const h = iconData.height ?? defaults.height ?? 512;
+  const left = iconData.left ?? defaults.left ?? 0;
+  const top = iconData.top ?? defaults.top ?? 0;
+  const body = iconData.body.replace(/currentColor/g, '#000000');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${left} ${top} ${w} ${h}">${body}</svg>`;
 }
 
 async function fetchIconsBatched(iconNames, onProgress) {
   const unique = [...new Set(iconNames)].filter((n) => !svgTextCache.has(n));
   if (!unique.length) return;
-  let done = 0;
-  const CONCURRENCY = 12;
-  let cursor = 0;
 
-  async function worker() {
-    while (cursor < unique.length) {
-      const name = unique[cursor++];
-      await fetchSvgText(name);
-      done++;
-      if (onProgress) onProgress(done, unique.length);
+  const chunks = [];
+  let current = [];
+  let currentLen = 0;
+  for (const name of unique) {
+    if (current.length && currentLen + name.length + 1 > 400) {
+      chunks.push(current);
+      current = [];
+      currentLen = 0;
     }
+    current.push(name);
+    currentLen += name.length + 1;
   }
-  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, unique.length) }, worker));
+  if (current.length) chunks.push(current);
+
+  let done = 0;
+  for (const chunk of chunks) {
+    const url = `https://api.iconify.design/game-icons.json?icons=${chunk.join(',')}`;
+    let data = null;
+
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        data = await res.json();
+        break;
+      } catch (e) {
+        if (attempt === 0) {
+          await new Promise((r) => setTimeout(r, 500));
+        } else {
+          console.warn('Error cargando lote de íconos:', e);
+        }
+      }
+    }
+
+    if (data) {
+      const icons = data.icons || {};
+      const aliases = data.aliases || {};
+      for (const name of chunk) {
+        const target = aliases[name]?.parent || name;
+        if (icons[target]) {
+          svgTextCache.set(name, buildSvgFromIconifyData(icons[target], data));
+        }
+      }
+    }
+
+    done += chunk.length;
+    if (onProgress) onProgress(done, unique.length);
+  }
 }
 
 async function getExtrudedIconGeometry(iconName, depthRatio = 0.16) {
-  const key = `${iconName}_${depthRatio}`;
+  const key = `${iconName}_${depthRatio}_${isMobile ? 'm' : 'd'}`;
   if (geoCache.has(key)) return geoCache.get(key);
 
   const svgText = await fetchSvgText(iconName);
@@ -171,7 +216,7 @@ async function getExtrudedIconGeometry(iconName, depthRatio = 0.16) {
 
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
   for (const s of shapes) {
-    for (const pt of s.getPoints(8)) {
+    for (const pt of s.getPoints(isMobile ? 4 : 8)) {
       if (pt.x < minX) minX = pt.x;
       if (pt.x > maxX) maxX = pt.x;
       if (pt.y < minY) minY = pt.y;
@@ -185,8 +230,8 @@ async function getExtrudedIconGeometry(iconName, depthRatio = 0.16) {
     bevelEnabled: true,
     bevelThickness: maxDim * 0.028,
     bevelSize: maxDim * 0.014,
-    bevelSegments: 2,
-    curveSegments: 6,
+    bevelSegments: isMobile ? 1 : 2,
+    curveSegments: isMobile ? 3 : 6,
   });
 
   geo.rotateX(Math.PI);
@@ -461,13 +506,11 @@ function makeHexTileTexture(recipe, seed) {
     }
   }
 
-  // Grano fino de cartón impreso
   for (let i = 0; i < 650; i++) {
     ctx.fillStyle = rng() > 0.5 ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.035)';
     ctx.fillRect(rng() * SIZE, rng() * SIZE, 2, 2);
   }
 
-  // Marco hexagonal interior
   ctx.strokeStyle = 'rgba(255,255,255,0.34)';
   ctx.lineWidth = 5;
   ctx.beginPath();
@@ -533,7 +576,8 @@ scene.add(new THREE.HemisphereLight(0xfffdf8, 0xc2bcb0, 0.95));
 
 const dirLight = new THREE.DirectionalLight(0xfffaf0, 1.15);
 dirLight.castShadow = true;
-dirLight.shadow.mapSize.set(2048, 2048);
+const shadowRes = isMobile ? 1024 : 2048;
+dirLight.shadow.mapSize.set(shadowRes, shadowRes);
 dirLight.shadow.bias = -0.0004;
 dirLight.shadow.camera.left = -28;
 dirLight.shadow.camera.right = 28;
@@ -557,6 +601,7 @@ scene.add(tablePlane);
 
 // Geometrías y materiales compartidos
 const hexGeo = new THREE.CylinderGeometry(HEX_RADIUS, HEX_RADIUS, HEX_HEIGHT, 6);
+const plinthGeo = new THREE.CylinderGeometry(1, 1.08, 0.16, 16);
 const cardboardEdgeMat = new THREE.MeshStandardMaterial({ color: '#c4b49a', roughness: 0.85 });
 const plinthMat = new THREE.MeshStandardMaterial({ color: '#27272a', roughness: 0.6, metalness: 0.15 });
 const pathDotGeo = new THREE.CylinderGeometry(0.32, 0.36, 0.22, 16);
@@ -569,11 +614,11 @@ let entries = [];
 let playerColorMap = new Map();
 let islandCenters = [];
 let islandUV = [];
-let pathStones = [];       // pathStones[i] = array de Vector3 entre loseta i e i+1
-let tileSlots = [];        // tileSlots[i] = Map(actorKey -> Vector3 en mundo)
-let tileOtrosLabels = [];  // tileOtrosLabels[i] = Sprite | null
-let clickableHexes = [];   // para raycasting (clic en loseta)
-let travelers = new Map(); // actorKey -> { key, displayName, color, group, label, appearances, appearanceSet, currentTileIdx, anim }
+let pathStones = [];
+let tileSlots = [];
+let tileOtrosLabels = [];
+let clickableHexes = [];
+let travelers = new Map();
 
 let worldGroup = new THREE.Group();
 scene.add(worldGroup);
@@ -678,7 +723,6 @@ async function buildWorld() {
   clickableHexes = [];
   travelers = new Map();
 
-  // Precargar íconos en lotes con indicador de progreso
   const iconsNeeded = ['meeple'];
   for (const entry of entries) {
     const recipe = catalog[normalizeKey(entry.game)] || fallbackRecipe(entry.game);
@@ -690,7 +734,6 @@ async function buildWorld() {
 
   const meepleGeo = await getExtrudedIconGeometry('meeple', 0.30);
 
-  // Registro de apariciones de cada persona (Vos + cada amigo con nombre)
   const personRegistry = new Map();
   personRegistry.set('__ME__', {
     key: '__ME__',
@@ -700,6 +743,11 @@ async function buildWorld() {
   });
 
   for (let idx = 0; idx < entries.length; idx++) {
+    if (idx % 6 === 0) {
+      document.getElementById('step-badge').textContent = `ARMANDO TABLERO (${idx + 1}/${entries.length})...`;
+      await new Promise((r) => setTimeout(r, 0));
+    }
+
     const entry = entries[idx];
     const key = normalizeKey(entry.game);
     const recipe = catalog[key] || fallbackRecipe(entry.game);
@@ -710,7 +758,6 @@ async function buildWorld() {
     tileGroup.rotation.y = BASE_YAW;
     worldGroup.add(tileGroup);
 
-    // 1. Loseta hexagonal
     const topTex = makeHexTileTexture(recipe, hashStr(key) + idx * 31);
     const topMat = new THREE.MeshStandardMaterial({ map: topTex, roughness: 0.78 });
     const hexMesh = new THREE.Mesh(hexGeo, [cardboardEdgeMat, topMat, cardboardEdgeMat]);
@@ -722,7 +769,6 @@ async function buildWorld() {
     tileGroup.add(hexMesh);
     clickableHexes.push(hexMesh);
 
-    // 2. Piezas 3D extruidas del juego
     for (const prop of recipe.props) {
       const geo = await getExtrudedIconGeometry(prop.icon, 0.16);
       const mat = getTokenMaterial(prop.color, !!prop.tr);
@@ -734,10 +780,8 @@ async function buildWorld() {
 
       const plinthR = Math.max(0.55, pieceSize * 0.34);
       const plinthH = 0.16;
-      const plinth = new THREE.Mesh(
-        new THREE.CylinderGeometry(plinthR, plinthR * 1.08, plinthH, 20),
-        plinthMat
-      );
+      const plinth = new THREE.Mesh(plinthGeo, plinthMat);
+      plinth.scale.set(plinthR, 1, plinthR);
       plinth.position.y = plinthH / 2;
       plinth.castShadow = true;
       plinth.receiveShadow = true;
@@ -753,7 +797,6 @@ async function buildWorld() {
       tileGroup.add(holder);
     }
 
-    // 3. Calcular slots en el borde frontal de la loseta (Vos + amigos + posible grupo de otros)
     const frontItems = [{ key: '__ME__', type: 'person', weight: 1.0 }];
     for (const p of entry.players) {
       if (isOtros(p)) {
@@ -783,7 +826,6 @@ async function buildWorld() {
     for (const item of frontItems) {
       const localX = cursorX + (item.weight * unitWidth) / 2;
       cursorX += item.weight * unitWidth;
-      // Arco suave acompañando el frente del hexágono
       const localZ = 3.85 - Math.abs(localX) * 0.12;
 
       if (item.type === 'otros') {
@@ -802,7 +844,6 @@ async function buildWorld() {
     tileSlots.push(slotMap);
     tileOtrosLabels.push(otrosLabel);
 
-    // 4. Camino de fichas hacia la siguiente loseta
     if (idx < entries.length - 1) {
       const nextPos = centers[idx + 1];
       const dist = tilePos.distanceTo(nextPos);
@@ -823,7 +864,6 @@ async function buildWorld() {
     }
   }
 
-  // 5. Crear los meeples viajeros persistentes (uno para Vos y uno para cada amigo)
   for (const [key, info] of personRegistry.entries()) {
     const group = new THREE.Group();
     group.rotation.y = BASE_YAW;
@@ -856,7 +896,6 @@ async function buildWorld() {
     });
   }
 
-  // Configurar timeline slider
   const slider = document.getElementById('timeline-slider');
   slider.max = Math.max(0, entries.length - 1);
   slider.value = 0;
@@ -874,7 +913,6 @@ function getDesiredTileForActor(actor, targetIdx) {
   if (actor.key === '__ME__') return targetIdx;
   if (actor.appearanceSet.has(targetIdx)) return targetIdx;
 
-  // Si ya jugó antes, se queda en la última loseta donde participó
   let lastPlayed = -1;
   for (const t of actor.appearances) {
     if (t < targetIdx) lastPlayed = t;
@@ -882,7 +920,6 @@ function getDesiredTileForActor(actor, targetIdx) {
   }
   if (lastPlayed !== -1) return lastPlayed;
 
-  // Si todavía no apareció, espera en su primera loseta
   return actor.appearances[0];
 }
 
@@ -927,7 +964,6 @@ function updateTravelers(targetIdx, instant = false) {
       }
       actor.currentTileIdx = destTile;
     } else if (destTile === targetIdx && actor.key !== '__ME__') {
-      // Ya estaba esperando en esta loseta: saltito de bienvenida
       actor.anim = {
         type: 'bounce',
         base: destPos.clone(),
@@ -938,7 +974,6 @@ function updateTravelers(targetIdx, instant = false) {
     }
   }
 
-  // Ordenar para que "Vos" salga primero y los amigos que continúan salten al lado
   pathHoppers.sort((a, b) => (a.actor.key === '__ME__' ? -1 : b.actor.key === '__ME__' ? 1 : 0));
 
   pathHoppers.forEach(({ actor, prevTile, destTile, destPos }, laneIdx) => {
@@ -947,7 +982,6 @@ function updateTravelers(targetIdx, instant = false) {
     const rawStones = pathStones[edgeIdx] || [];
     const orderedStones = forward ? rawStones : [...rawStones].reverse();
 
-    // Vector perpendicular al camino para que no se superpongan al saltar juntos
     const dir = new THREE.Vector3().subVectors(destPos, actor.group.position).setY(0).normalize();
     const perp = new THREE.Vector3(-dir.z, 0, dir.x);
     const laneOffset = laneIdx === 0 ? 0 : (laneIdx % 2 === 1 ? 1 : -1) * Math.ceil(laneIdx / 2) * 0.72;
@@ -1064,6 +1098,11 @@ function renderStatsPanel() {
   `;
 }
 
+function getTileZoom() {
+  const MIN_VISIBLE_WIDTH = 20;
+  return Math.min(1.0, Math.max(0.38, (frustumSize * aspect) / MIN_VISIBLE_WIDTH));
+}
+
 function updateFocus(instant = false) {
   if (!entries.length) return;
 
@@ -1095,7 +1134,6 @@ function updateFocus(instant = false) {
     targetZoom = Math.min(0.95, Math.min(zoomX, zoomY) * 0.86);
     targetYaw = BASE_YAW;
 
-    // Expandir frustum de sombra para cubrir el tablero
     const sh = Math.min(130, Math.max(30, Math.max(spanScreenX, spanScreenY) * 0.65));
     dirLight.shadow.camera.left = -sh;
     dirLight.shadow.camera.right = sh;
@@ -1139,7 +1177,6 @@ function updateFocus(instant = false) {
     updateTravelers(currentIndex, instant);
   }
 
-  // Mostrar etiquetas solo en la loseta activa (y ocultar todas en Vista Panorámica)
   for (const actor of travelers.values()) {
     actor.label.visible = !isOverview && actor.currentTileIdx === currentIndex;
   }
@@ -1223,7 +1260,6 @@ window.addEventListener('wheel', (e) => {
   setTimeout(() => { wheelLock = false; }, 320);
 });
 
-// Arrastre para girar cámara + clic limpio para saltar a una loseta
 let isDragging = false;
 let pointerDownPos = { x: 0, y: 0 };
 let lastPointerX = 0;
@@ -1262,7 +1298,6 @@ window.addEventListener('pointerup', (e) => {
   }
 });
 
-// Modal CSV + carga de archivo
 const modal = document.getElementById('modal');
 const csvInput = document.getElementById('csv-input');
 const csvFile = document.getElementById('csv-file');
@@ -1298,12 +1333,12 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
   if (isOverview) {
-  updateFocus(true);
-} else {
-  targetZoom = getTileZoom();
-  camera.zoom = targetZoom;
-  camera.updateProjectionMatrix();
-}
+    updateFocus(true);
+  } else {
+    targetZoom = getTileZoom();
+    camera.zoom = targetZoom;
+    camera.updateProjectionMatrix();
+  }
 });
 
 // ---------------- LOOP DE ANIMACIÓN ----------------
@@ -1379,8 +1414,14 @@ async function init() {
 
   csvInput.value = initialCsv;
   entries = parseCSV(initialCsv);
-  await buildWorld();
-  animate();
+
+  try {
+    await buildWorld();
+    animate();
+  } catch (err) {
+    console.error(err);
+    document.getElementById('step-badge').textContent = `ERROR: ${err.message}`;
+  }
 }
 
 init();
