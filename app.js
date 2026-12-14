@@ -120,27 +120,72 @@ async function fetchSvgText(iconName) {
     return text;
   } catch (e) {
     console.warn(`No se pudo cargar ícono "${iconName}":`, e);
-    svgTextCache.set(iconName, null);
     return null;
   }
+}
+
+function buildSvgFromIconifyData(iconData, defaults) {
+  const w = iconData.width ?? defaults.width ?? 512;
+  const h = iconData.height ?? defaults.height ?? 512;
+  const left = iconData.left ?? defaults.left ?? 0;
+  const top = iconData.top ?? defaults.top ?? 0;
+  const body = iconData.body.replace(/currentColor/g, '#000000');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${left} ${top} ${w} ${h}">${body}</svg>`;
 }
 
 async function fetchIconsBatched(iconNames, onProgress) {
   const unique = [...new Set(iconNames)].filter((n) => !svgTextCache.has(n));
   if (!unique.length) return;
-  let done = 0;
-  const CONCURRENCY = 12;
-  let cursor = 0;
 
-  async function worker() {
-    while (cursor < unique.length) {
-      const name = unique[cursor++];
-      await fetchSvgText(name);
-      done++;
-      if (onProgress) onProgress(done, unique.length);
+  // Agrupar íconos manteniendo la URL por debajo del límite de 500 caracteres de Iconify
+  const chunks = [];
+  let current = [];
+  let currentLen = 0;
+  for (const name of unique) {
+    if (current.length && currentLen + name.length + 1 > 400) {
+      chunks.push(current);
+      current = [];
+      currentLen = 0;
     }
+    current.push(name);
+    currentLen += name.length + 1;
   }
-  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, unique.length) }, worker));
+  if (current.length) chunks.push(current);
+
+  let done = 0;
+  for (const chunk of chunks) {
+    const url = `https://api.iconify.design/game-icons.json?icons=${chunk.join(',')}`;
+    let data = null;
+
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        data = await res.json();
+        break;
+      } catch (e) {
+        if (attempt === 0) {
+          await new Promise((r) => setTimeout(r, 500));
+        } else {
+          console.warn('Error cargando lote de íconos:', e);
+        }
+      }
+    }
+
+    if (data) {
+      const icons = data.icons || {};
+      const aliases = data.aliases || {};
+      for (const name of chunk) {
+        const target = aliases[name]?.parent || name;
+        if (icons[target]) {
+          svgTextCache.set(name, buildSvgFromIconifyData(icons[target], data));
+        }
+      }
+    }
+
+    done += chunk.length;
+    if (onProgress) onProgress(done, unique.length);
+  }
 }
 
 async function getExtrudedIconGeometry(iconName, depthRatio = 0.16) {
@@ -573,7 +618,7 @@ let pathStones = [];       // pathStones[i] = array de Vector3 entre loseta i e 
 let tileSlots = [];        // tileSlots[i] = Map(actorKey -> Vector3 en mundo)
 let tileOtrosLabels = [];  // tileOtrosLabels[i] = Sprite | null
 let clickableHexes = [];   // para raycasting (clic en loseta)
-let travelers = new Map(); // actorKey -> { key, displayName, color, group, label, appearances, appearanceSet, currentTileIdx, anim }
+let travelers = new Map(); // actorKey -> { key, displayName, color, group, mesh, label, appearances, appearanceSet, currentTileIdx, anim }
 
 let worldGroup = new THREE.Group();
 scene.add(worldGroup);
